@@ -1,0 +1,303 @@
+{
+ "total": 49,
+ "byKind": {
+  "binary-noise": 48,
+  "svg": 1
+ },
+ "hits": [
+  {
+   "line": 59303,
+   "len": 180,
+   "kind": "binary-noise",
+   "note": "..'......r..jX......!i.....j...Z,q..zV.j...).q..zX.i.....j.."
+  },
+  {
+   "line": 59308,
+   "len": 158,
+   "kind": "binary-noise",
+   "note": "......z.....i..z.hz..n*.jYh}.br&.......zX.i..~Z+i.h........."
+  },
+  {
+   "line": 59321,
+   "len": 131,
+   "kind": "binary-noise",
+   "note": "..b...m.fj.Z...jW.jf...........f.v....Z....)...h...zY....jf."
+  },
+  {
+   "line": 59555,
+   "len": 494,
+   "kind": "binary-noise",
+   "note": ".+.r...+.r.+.'-...{&..).jV..........y.^...v....,jwk..^...jW."
+  },
+  {
+   "line": 64626,
+   "len": 133,
+   "kind": "binary-noise",
+   "note": "r..J.....v+Bj.]...z{E........hr....h.f...^v........j..q...g."
+  },
+  {
+   "line": 128531,
+   "len": 162,
+   "kind": "binary-noise",
+   "note": ".......*.........................-.g2...........-.g-.g-.g..."
+  },
+  {
+   "line": 130088,
+   "len": 162,
+   "kind": "binary-noise",
+   "note": ".......*.........................-.g2...........-.g-.g-.g..."
+  },
+  {
+   "line": 130284,
+   "len": 162,
+   "kind": "binary-noise",
+   "note": ".......*.........................-.g2...........-.g-.g-.g..."
+  },
+  {
+   "line": 130585,
+   "len": 200,
+   "kind": "binary-noise",
+   "note": ".M5.m7..9..;..=.Mu.mw..y..{..}.M..m...........M..m.........."
+  },
+  {
+   "line": 130588,
+   "len": 256,
+   "kind": "binary-noise",
+   "note": "....Q. ..0..A..QU.a..q......Y...........]...........Q. ..0.."
+  },
+  {
+   "line": 130591,
+   "len": 256,
+   "kind": "binary-noise",
+   "note": ".]........1..r.(..8..I5..]........1..r.(..8..I5..]........1."
+  },
+  {
+   "line": 130924,
+   "len": 26316,
+   "kind": "binary-noise",
+   "note": "....x...%z.\"...~W...&...q....-i.....s*..X...b........Z.....&"
+  },
+  {
+   "line": 133356,
+   "len": 219,
+   "kind": "binary-noise",
+   "note": "\"V..'.jW..'.zw..'.y...'...b.+\".+...%..hj.................y.k"
+  },
+  {
+   "line": 133357,
+   "len": 242,
+   "kind": "binary-noise",
+   "note": "j.....i..z.....z*.m.....z*.j..y.....j.....z....^.....-z*...."
+  },
+  {
+   "line": 133385,
+   "len": 176,
+   "kind": "binary-noise",
+   "note": ".'\".Ih...j.....y.....r.ij.Z.G..+....zZ ...z'..*'j....b.v.z.."
+  },
+  {
+   "line": 133483,
+   "len": 331,
+   "kind": "binary-noise",
+   "note": ".+R....'..'.q.^..^............y6.......j..z.Qz..j......'...."
+  },
+  {
+   "line": 133487,
+   "len": 216,
+   "kind": "binary-noise",
+   "note": ".W.......=....n........e............j..z.....I.,...zj+.&...Z"
+  },
+  {
+   "line": 133496,
+   "len": 120,
+   "kind": "binary-noise",
+   "note": ".n...............R..h.......{E......r....,y....^.{.jg...]..,"
+  },
+  {
+   "line": 133505,
+   "len": 644,
+   "kind": "binary-noise",
+   "note": "\"{..'C..Z..+.......*'O*^I..z.Z....Z..g......B.'..'..'.q.^R.S"
+  },
+  {
+   "line": 133547,
+   "len": 200,
+   "kind": "binary-noise",
+   "note": ".M5.m7..9..;..=.Mu.mw..y..{..}.M..m...........M..m.........."
+  },
+  {
+   "line": 134198,
+   "len": 502,
+   "kind": "binary-noise",
+   "note": "u...W.jY^..ez........jv.u.....y..z..jw^......z..u.....z....."
+  },
+  {
+   "line": 134199,
+   "len": 195,
+   "kind": "binary-noise",
+   "note": ".{^..!zy...^......jw!zy...^.f.r.....zg....z)..g....z)..k...."
+  },
+  {
+   "line": 134200,
+   "len": 156,
+   "kind": "binary-noise",
+   "note": "m......{....z..z...{........{...........|....z|...pj........"
+  },
+  {
+   "line": 134274,
+   "len": 177,
+   "kind": "binary-noise",
+   "note": "........2.{,.'.................'.~.,z{Z...k&....j{^........."
+  },
+  {
+   "line": 134303,
+   "len": 153,
+   "kind": "binary-noise",
+   "note": "jw!y./r...'..z'...z....*............z...Z*..e....V...ez....*"
+  },
+  {
+   "line": 134305,
+   "len": 162,
+   "kind": "binary-noise",
+   "note": "j.......^j...z....j........m........z.^j..m........z.....j.."
+  },
+  {
+   "line": 134308,
+   "len": 163,
+   "kind": "binary-noise",
+   "note": "........^....z,j........j..m........z.^...m.....z........j.."
+  },
+  {
+   "line": 134310,
+   "len": 179,
+   "kind": "binary-noise",
+   "note": "}.......^}...z.j..}.....j..m........z.^}..m.....z..i.....z.."
+  },
+  {
+   "line": 134313,
+   "len": 179,
+   "kind": "binary-noise",
+   "note": ".GZ....(.z...g.............n(..Kh.h..+ay.hz..~.^m...z ..s.8."
+  },
+  {
+   "line": 134321,
+   "len": 124,
+   "kind": "binary-noise",
+   "note": "z....ez.h...zy....j.^.w...,zx..7...^..(..$../j.^..d.)/..+..Z"
+  },
+  {
+   "line": 134378,
+   "len": 131,
+   "kind": "binary-noise",
+   "note": ".*.u......v...^....w^..]z....b........b......z.^.).z.^..iz.."
+  },
+  {
+   "line": 134392,
+   "len": 127,
+   "kind": "binary-noise",
+   "note": ".*.u...).z..u.....z....b.......j^.).z.^..b....{.u..z...j^.)."
+  },
+  {
+   "line": 134405,
+   "len": 127,
+   "kind": "binary-noise",
+   "note": ".*.u...(iz..u.....z....b........^.).z.^..b....{.u..z....^.)."
+  },
+  {
+   "line": 134419,
+   "len": 121,
+   "kind": "binary-noise",
+   "note": ".*.u...)...b...z.^..b.*^.)....z......z,zg^..b.*^.).y..u...)."
+  },
+  {
+   "line": 134423,
+   "len": 122,
+   "kind": "binary-noise",
+   "note": ".*.z.....z.....v.#.+k.9.v.#.(m.....o.9...#..o.9.....x.v.#..k"
+  },
+  {
+   "line": 134435,
+   "len": 170,
+   "kind": "binary-noise",
+   "note": ".*.....).u.....z..i..z....b..k...i...w^..]z...f....z..i....."
+  },
+  {
+   "line": 134436,
+   "len": 122,
+   "kind": "binary-noise",
+   "note": ".*.u...)...b.......f.z.....u...)...gj;-.f....j..zg^..b...u.."
+  },
+  {
+   "line": 134462,
+   "len": 170,
+   "kind": "binary-noise",
+   "note": ".*.......u.....z..i..z....^..k...i...w^..]z..z.....z..i....."
+  },
+  {
+   "line": 134463,
+   "len": 122,
+   "kind": "binary-noise",
+   "note": ".*.u.......b......z..z.....u.......gj;-z.....j..zg^..^...u.."
+  },
+  {
+   "line": 134470,
+   "len": 170,
+   "kind": "binary-noise",
+   "note": ".*.......u.....z.....z....^..k.......w^..]z..zk....z........"
+  },
+  {
+   "line": 134471,
+   "len": 122,
+   "kind": "binary-noise",
+   "note": ".*.u.......b......zk.z.....u.......gj;-zk.......zg^..^...u.."
+  },
+  {
+   "line": 134477,
+   "len": 161,
+   "kind": "binary-noise",
+   "note": ".*.......z..zg^..]z..zg^..^...z....^.........u.....z..v....^"
+  },
+  {
+   "line": 134478,
+   "len": 187,
+   "kind": "binary-noise",
+   "note": ".*.u.....z..v....^....{k...z....gj;-zjk...y..u.....y........"
+  },
+  {
+   "line": 134635,
+   "len": 380,
+   "kind": "binary-noise",
+   "note": "zko.7..;..x.....7..x.....;..f..(h.)..7..f...(.)..;....zx..;."
+  },
+  {
+   "line": 134652,
+   "len": 200,
+   "kind": "binary-noise",
+   "note": "{9.zg..7.y...g....u....fzv..7.jx.....v....zx......'..h.:)..^"
+  },
+  {
+   "line": 334713,
+   "len": 1074,
+   "kind": "binary-noise",
+   "note": "\"y..J.....@^.).6.B.{-U..i.^..$..b..^...z.^j..x7....tJ...'..b"
+  },
+  {
+   "line": 334757,
+   "len": 778,
+   "kind": "binary-noise",
+   "note": "6........>...q+.....+..mz...'(u.h..e...\"{..'T.............h."
+  },
+  {
+   "line": 334911,
+   "len": 200,
+   "kind": "binary-noise",
+   "note": ".M5.m7..9..;..=.Mu.mw..y..{..}.M..m...........M..m.........."
+  },
+  {
+   "line": 352274,
+   "len": 3340,
+   "kind": "svg",
+   "note": "<svg xmlns=\"http://www.w3.org/2000/svg\" xml:space=\"preserve\""
+  }
+ ]
+}

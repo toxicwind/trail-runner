@@ -1,0 +1,29 @@
+{
+ "extracted_at": "2026-09-30T22:35:09.174Z",
+ "source": "/home/toxic/Downloads/wtf.txt",
+ "entry_count": 427,
+ "hits": [
+  {
+   "request_url": "https://scontent-den2-1.xx.fbcdn.net/v/t39.82052-6/818360188_2743254706071203_7948099328015433910_n.png",
+   "status": 200,
+   "response_header": {
+    "name": "x-everstore-unified-metadata",
+    "value": "0"
+   },
+   "http_version": "HTTP/3",
+   "server_ip": "2a03:2880:f32b:82:face:b00c:0:3",
+   "page": "https://muse.ai/thread/7b7b94e7-e310-4ad9-b4dd-f85ee86f97ca"
+  },
+  {
+   "request_url": "https://scontent-den2-1.xx.fbcdn.net/v/t39.82052-6/731111656_1509405490202341_4984628977952030827_n.png",
+   "status": 200,
+   "response_header": {
+    "name": "x-everstore-unified-metadata",
+    "value": "0"
+   },
+   "http_version": "HTTP/3",
+   "server_ip": "2a03:2880:f32b:82:face:b00c:0:3",
+   "page": "https://muse.ai/thread/7b7b94e7-e310-4ad9-b4dd-f85ee86f97ca"
+  }
+ ]
+}
